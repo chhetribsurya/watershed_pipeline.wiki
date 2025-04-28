@@ -122,7 +122,7 @@ This file contains the subject IDs along with their population ancestry.
 - **File Type:** Text file (.txt)
 - **Columns:**
   - The first column should contain subject IDs.
-  - The second column should contain a single population ancestry (e.g., EUR, AFR, EAS, SAS, GLOBAL).
+  - The second column may contain a single population ancestry (e.g., EUR, AFR, EAS, SAS, GLOBAL).
 
 **Example:**
 
